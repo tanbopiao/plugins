@@ -872,6 +872,11 @@
       "name": "artlist",
       "source": "third_party/artlist",
       "description": "Generate images, videos, music, and voice-overs with AI, and find licensed music and sound effects in the Artlist catalog."
+    },
+    {
+      "name": "scalable-capital",
+      "source": "third_party/scalable-capital",
+      "description": "View your Scalable Capital portfolios, holdings, cash, savings, and market data, manage watchlists, alerts, and groups, and preview or place trades and savings plans."
     }
   ]
 }
